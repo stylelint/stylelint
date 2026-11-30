@@ -9,6 +9,7 @@ const result = await stylelint.lint({
   files: ["*.css"]
   // other options...
 });
+
 console.log(result);
 ```
 
