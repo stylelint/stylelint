@@ -46,7 +46,7 @@ Force enabling/disabling of color. [More info](options.md#color).
 
 ### `--concurrency`
 
-Lint files in parallel using worker threads (experimental). The value is either a positive integer or "auto". [More info](options.md#concurrency).
+Lint files in parallel using worker threads (experimental). The value is either a positive integer or `"auto"`. [More info](options.md#concurrency).
 
 ### `--config-basedir`
 
