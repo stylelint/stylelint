@@ -2,10 +2,12 @@
 
 ## 18.2.0 - 2026-12-02
 
-- Fixed: `font-weight-notation` false positives and negatives for `font` shorthands with `normal` and a named weight ([#9672](https://github.com/stylelint/stylelint/pull/9672)) ([@jeddy3](https://github.com/jeddy3)).
-- Fixed: `meta.url` missing trailing slashes for rules ([#9684](https://github.com/stylelint/stylelint/pull/9684)) ([@lishaduck](https://github.com/lishaduck)).
-- Fixed: `NoFilesFoundError` message for escaped input paths ([#9686](https://github.com/stylelint/stylelint/pull/9686)) ([@ybiquitous](https://github.com/ybiquitous)).
+It fixes 4 bugs.
+
 - Fixed: performance regression for file paths in many directories ([#9676](https://github.com/stylelint/stylelint/pull/9676)) ([@christianvuerings](https://github.com/christianvuerings)).
+- Fixed: `NoFilesFoundError` message for escaped input paths ([#9686](https://github.com/stylelint/stylelint/pull/9686)) ([@ybiquitous](https://github.com/ybiquitous)).
+- Fixed: `meta.url` missing trailing slashes for rules ([#9684](https://github.com/stylelint/stylelint/pull/9684)) ([@lishaduck](https://github.com/lishaduck)).
+- Fixed: `font-weight-notation` false positives and negatives for `font` shorthands with `normal` and a named weight ([#9672](https://github.com/stylelint/stylelint/pull/9672)) ([@jeddy3](https://github.com/jeddy3)).
 
 ## 18.1.0 - 2026-11-20
 
