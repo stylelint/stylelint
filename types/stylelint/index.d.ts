@@ -280,7 +280,7 @@ declare namespace stylelint {
 		 * Should not be overridden on a per-file basis
 		 *
 		 * @experimental
-		 * @see [concurrency](https://stylelint.io/user-guide/configure#concurrency)
+		 * @see [concurrency](https://stylelint.io/user-guide/configure/#concurrency)
 		 */
 		concurrency?: number | 'auto';
 		/**
