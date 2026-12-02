@@ -76,7 +76,7 @@ For example:
 stylelint "**/*.css" --concurrency auto
 ```
 
-With `"auto"`, there's a worker for every 50 files, up to half the available CPU cores, and few files are linted in the main thread because starting workers would cost more than it saves.
+With `"auto"`, there's a worker for every 50 files, up to half the available CPU cores. The main thread lints the files when that gives fewer than two workers.
 
 The option:
 
