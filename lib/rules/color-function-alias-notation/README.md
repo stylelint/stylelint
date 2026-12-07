@@ -89,3 +89,45 @@ a { color: rgba(0 0 0) }
 ```css
 a { color: hsla(270 60% 50% / 15%) }
 ```
+
+## Optional secondary options
+
+### `except`
+
+```json
+{ "except": ["array", "of", "options"] }
+```
+
+#### `"with-alpha-component"`
+
+Reverse the primary option when the function has an explicit alpha component, including an alpha value of `1` or `100%`.
+
+Given:
+
+```json
+{
+  "color-function-alias-notation": [
+    "without-alpha",
+    { "except": ["with-alpha-component"] }
+  ]
+}
+```
+
+The following pattern is considered a problem:
+
+<!-- prettier-ignore -->
+```css
+a { color: rgb(0, 0, 0, 1) }
+```
+
+The following patterns are _not_ considered problems:
+
+<!-- prettier-ignore -->
+```css
+a { color: rgba(0, 0, 0, 1) }
+```
+
+<!-- prettier-ignore -->
+```css
+a { color: rgb(0 0 0) }
+```
