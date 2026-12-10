@@ -100,7 +100,7 @@ a { color: hsla(270 60% 50% / 15%) }
 
 #### `"with-alpha-component"`
 
-Reverse the primary option when the function has an explicit alpha component, including an alpha value of `1` or `100%`.
+Reverse the primary option for functions with an alpha component.
 
 Given:
 
@@ -117,17 +117,12 @@ The following pattern is considered a problem:
 
 <!-- prettier-ignore -->
 ```css
-a { color: rgb(0, 0, 0, 1) }
+a { color: rgb(0, 0, 0, 1); }
 ```
 
-The following patterns are _not_ considered problems:
+The following pattern is _not_ considered a problem:
 
 <!-- prettier-ignore -->
 ```css
-a { color: rgba(0, 0, 0, 1) }
-```
-
-<!-- prettier-ignore -->
-```css
-a { color: rgb(0 0 0) }
+a { color: rgba(0, 0, 0, 1); }
 ```
