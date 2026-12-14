@@ -125,11 +125,13 @@ The following values are used as cache keys:
 
 - Stylelint version
 - Options
+- Package versions of plugins specified as [locaters](configure.md#plugins)
+- [Reference files](configure.md#referencefiles)
 
 Enabling this option can dramatically improve Stylelint's speed because only changed files are linted.
 
 > [!WARNING]
-> Plugins version and implementation are not used as cache keys. We recommend that you delete the cache when updating plugins.
+> Plugin implementations and plugin objects are not used as cache keys. We recommend that you delete the cache when changing a plugin without changing its package version, or when updating a plugin object.
 
 _If you run Stylelint with `cache` and then run Stylelint without `cache`, Stylelint deletes the `.stylelintcache` because we have to assume that the second command invalidated `.stylelintcache`._
 
