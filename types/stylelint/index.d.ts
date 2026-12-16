@@ -567,7 +567,11 @@ declare namespace stylelint {
 		>;
 		'block-no-empty': CoreRule<true, { ignore: OneOrMany<'comments'> }>;
 		'block-no-redundant-nested-style-rules': CoreRule<true>;
-		'color-function-alias-notation': CoreRule<'with-alpha' | 'without-alpha', {}, AutofixMessage>;
+		'color-function-alias-notation': CoreRule<
+			'with-alpha' | 'without-alpha',
+			{ except: OneOrMany<'with-alpha-component'> },
+			AutofixMessage
+		>;
 		'color-function-notation': CoreRule<
 			'modern' | 'legacy',
 			{ ignore: OneOrMany<'with-var-inside'> }
