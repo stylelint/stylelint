@@ -273,6 +273,9 @@ It accepts an options object and a callback that is invoked with warnings from t
 - `result?`: the PostCSS result for resolving and invoking custom rules
 - `context?`: the [context](../contributor-guide/rules.md#context) for the rule you are invoking
 
+> [!NOTE]
+> This function doesn't support custom messages, custom URLs or configuration comments.
+
 Use the warning to create a _new_ warning _from your plugin rule_ that you report with [`stylelint.utils.report()`](#stylelintutilsreport).
 
 For example, imagine you want to create a plugin that runs [`at-rule-no-unknown`](../../lib/rules/at-rule-no-unknown/README.md) with a built-in list of exceptions for at-rules provided by your preprocessor-of-choice:
