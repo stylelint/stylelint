@@ -29,11 +29,15 @@ type PropertyNamesOfType<T, U> = {
 
 type ReferenceRootsCache = {
 	getRoots(entries?: stylelint.Config['_resolvedReferenceFiles']): Promise<PostCSS.Root[]>;
+	getFiles(entries?: stylelint.Config['_resolvedReferenceFiles']): Promise<string[]>;
 };
 
 type FileCache = {
-	calcHashOfConfig: (config: stylelint.Config) => void;
-	hasFileChanged: (absoluteFilepath: string) => boolean;
+	hasFileChanged: (
+		absoluteFilepath: string,
+		config: stylelint.Config,
+		referenceFiles: string[],
+	) => boolean;
 	reconcile: () => void;
 	destroy: () => void;
 	removeEntry: (absoluteFilepath: string) => void;
