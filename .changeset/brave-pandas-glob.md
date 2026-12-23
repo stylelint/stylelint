@@ -2,4 +2,4 @@
 "stylelint": patch
 ---
 
-Fixed: `referenceFiles` not finding files in a directory with glob characters
+Fixed: `ignoreFiles`, `overrides.files` and `referenceFiles` for directories with special characters
