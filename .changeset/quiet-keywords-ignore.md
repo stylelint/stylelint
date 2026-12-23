@@ -1,5 +1,5 @@
 ---
-"stylelint": patch
+"stylelint": minor
 ---
 
-Fixed `declaration-property-value-keyword-no-deprecated` `ignoreKeywords` option for multi-value declarations
+Fixed: `declaration-property-value-keyword-no-deprecated` false positives and negatives for multi-value declarations with `ignoreKeywords`
