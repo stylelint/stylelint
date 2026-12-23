@@ -2,15 +2,17 @@
 
 ## 18.3.0 - 2026-12-23
 
+It adds 1 new option to a rule and fixes 8 bugs.
+
 - Added: `except: ["with-alpha-component"]` to `color-function-alias-notation` ([#9699](https://github.com/stylelint/stylelint/pull/9699)) ([@ashish358](https://github.com/ashish358)).
 - Fixed: `cache` false negatives for a changed reference file or plugin package version ([#9713](https://github.com/stylelint/stylelint/pull/9713)) ([@jeddy3](https://github.com/jeddy3)).
+- Fixed: multi-line configuration comments and repeated rule names ([#9711](https://github.com/stylelint/stylelint/pull/9711)) ([@jeddy3](https://github.com/jeddy3)).
 - Fixed: `declaration-block-no-redundant-longhand-properties` autofix moving or removing comments ([#9705](https://github.com/stylelint/stylelint/pull/9705)) ([@DungNguyen2203](https://github.com/DungNguyen2203)).
 - Fixed: `declaration-block-no-redundant-longhand-properties` false negatives for `border` ([#9710](https://github.com/stylelint/stylelint/pull/9710)) ([@jeddy3](https://github.com/jeddy3)).
 - Fixed: `declaration-block-no-redundant-longhand-properties` false positives for whole-value functions ([#9723](https://github.com/stylelint/stylelint/pull/9723)) ([@Inf1mum](https://github.com/Inf1mum)).
 - Fixed: `declaration-property-value-keyword-no-deprecated` false positives and negatives for multi-value declarations with `ignoreKeywords` ([#9732](https://github.com/stylelint/stylelint/pull/9732)) ([@mdabydeen](https://github.com/mdabydeen)).
 - Fixed: `relative-selector-nesting-notation` autofix misplacing whitespace in selector lists ([#9697](https://github.com/stylelint/stylelint/pull/9697)) ([@danielrentz](https://github.com/danielrentz)).
 - Fixed: `selector-no-unmatchable` false positives for `:only-child` on view transition pseudo-elements ([#9707](https://github.com/stylelint/stylelint/pull/9707)) ([@jeddy3](https://github.com/jeddy3)).
-- Fixed: multi-line configuration comments and repeated rule names ([#9711](https://github.com/stylelint/stylelint/pull/9711)) ([@jeddy3](https://github.com/jeddy3)).
 
 ## 18.2.0 - 2026-12-02
 
