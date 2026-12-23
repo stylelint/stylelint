@@ -1,5 +1,6 @@
 import type * as PostCSS from 'postcss';
 import type { cosmiconfig, TransformSync as CosmiconfigTransformSync } from 'cosmiconfig';
+import type { Ignore } from 'ignore';
 
 type ConfigExtends = string | stylelint.Config | (string | stylelint.Config)[];
 
@@ -1671,6 +1672,7 @@ declare namespace stylelint {
 		_postcssResultCache: Map<string, { result: PostCSS.Result; code: string }>;
 		_compiledOverridesCache: Map<string, CompiledOverride[]>;
 		_fileCache: FileCache;
+		_fileIgnorer?: Ignore;
 		_referenceFilesCache: Map<string, Promise<string[]>>;
 		_referenceRootsCache: ReferenceRootsCache;
 	};
