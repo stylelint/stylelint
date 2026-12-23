@@ -63,3 +63,9 @@ a { --foo: #f00; color: var(--bar, var(--foo)); }
 @property --foo { syntax: "<color>"; inherits: false; initial-value: #f00; }
 a { color: var(--foo); }
 ```
+
+<!-- prettier-ignore -->
+```css
+@function --avatar-size(--length) { result: calc(var(--length) * 2); }
+a { width: --avatar-size(10px); }
+```
