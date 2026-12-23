@@ -22,7 +22,7 @@ a {
 }
 ```
 
-This rule will only complain if you've used the longhand equivalent of _all_ the properties that the shorthand will set and if their values are not [CSS-wide keywords](https://www.w3.org/TR/css-values/#common-keywords) like `initial`, `inherit` etc.
+This rule will only complain if you've used the longhand equivalent of _all_ the properties that the shorthand will set and if their values are not [CSS-wide keywords](https://drafts.csswg.org/css-values-4/#common-keywords) like `initial` and `inherit`, or [whole-value functions](https://drafts.csswg.org/css-values-5/#whole-value) like `cycle()`.
 
 This rule complains when the following shorthand properties can be used:
 
