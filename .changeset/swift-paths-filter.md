@@ -2,4 +2,4 @@
 "stylelint": patch
 ---
 
-Fixed: performance of filtering file paths
+Fixed: filtering file paths performance
