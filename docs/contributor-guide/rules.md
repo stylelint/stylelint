@@ -163,14 +163,14 @@ Using `word` is the slowest approach to finding a location within a node, especi
 
 When using offsets and positions, you can use the `nodeFieldIndices` utilities, e.g. `declarationValueIndex()`, to get the index of part of a node. These utilities account for the `raw` fields in the PostCSS AST.
 
-In the following example of using `index`, `endIndex` and the `declarationValueIndex()` utility, the location spans the value of the declaration:
+Count an index in the text from `getDeclarationValue()`, `getAtRuleParams()` or `getRuleSelector()`, as PostCSS removes comments from `value`, `params` and `selector`. If you use the index with `positionBy()` or `rangeBy()`, rather than `report()`, pass it to `getSourceIndex()` first.
+
+In the following example of using `index`, `endIndex` and the `declarationValueIndex()` and `declarationValueEndIndex()` utilities, the location spans the value of the declaration:
 
 ```js
 root.walkDecls((declNode) => {
-  const { prop, value } = declNode;
-
-  const index = declarationValueIndex(decl);
-  const endIndex = index + value.length;
+  const index = declarationValueIndex(declNode);
+  const endIndex = declarationValueEndIndex(declNode);
 
   report({
     result,
@@ -187,10 +187,10 @@ This approach also works well when using construct-specific parsers:
 
 ```js
 root.walkDecls((declNode) => {
-  const { prop, value: declValue } = declNode;
+  const declValue = getDeclarationValue(declNode);
 
   valueParser(declValue).walk(({ value, sourceIndex }) => {
-    const index = declarationValueIndex(decl) + sourceIndex;
+    const index = declarationValueIndex(declNode) + sourceIndex;
     const endIndex = index + value.length;
 
     report({
